@@ -1,4 +1,4 @@
-temp = int(input("Écrivez une température en °C : "))
+temp = float(input("Écrivez une température en °C : "))
 humidite = int(input("Écrivez une humidité en % : "))
 
 if 19 <= temp <= 24 and 40 <= humidite <= 60:
